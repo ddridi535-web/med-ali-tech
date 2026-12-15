@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340">
+  <rect width="640" height="340" fill="#0d1117"/>
+  <circle cx="540" cy="60" r="130" fill="#2f81f7" opacity="0.12"/>
+  <rect x="70" y="55" width="500" height="230" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="70" y="55" width="500" height="36" rx="14" fill="#21262d"/>
+  <circle cx="95" cy="73" r="5" fill="#ff5f56"/><circle cx="112" cy="73" r="5" fill="#ffbd2e"/><circle cx="129" cy="73" r="5" fill="#27c93f"/>
+  <rect x="100" y="115" width="130" height="60" rx="10" fill="#0d1117" stroke="#2f81f7"/>
+  <rect x="250" y="115" width="130" height="60" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect x="400" y="115" width="130" height="60" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect x="100" y="195" width="430" height="14" rx="7" fill="#30363d"/>
+  <rect x="100" y="220" width="310" height="14" rx="7" fill="#21262d"/>
+  <text x="320" y="268" text-anchor="middle" font-family="monospace" font-size="14" fill="#58a6ff">med-ali-tech.cv • GitHub Pages + HTTPS</text>
+</svg>
