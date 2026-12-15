@@ -96,3 +96,44 @@ footer {
     color: var(--muted);
     font-size: 0.9rem;
 }
+
+/* Tools styling */
+.tool-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.tool-box label { font-size: 0.9rem; color: var(--muted); }
+.tool-box textarea, .tool-box input[type="text"] {
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.7rem;
+    font-family: monospace;
+    font-size: 0.9rem;
+    resize: vertical;
+}
+.btn-primary {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 0.55rem 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    align-self: flex-start;
+}
+.btn-primary:hover { opacity: 0.9; }
+.tool-output {
+    background: var(--bg);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 0.7rem;
+    font-family: monospace;
+    font-size: 0.9rem;
+    word-break: break-all;
+    min-height: 2.5rem;
+    color: var(--text);
+}

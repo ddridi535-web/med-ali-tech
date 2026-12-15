@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأدوات | Med Ali Tech</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="/" class="brand">Med Ali Tech</a>
+        <nav>
+            <a href="/projects/">المشاريع</a>
+            <a href="/blog/">المدونة</a>
+            <a href="/tools/" class="active">الأدوات</a>
+            <a href="/docs/architecture.html">التوثيق</a>
+            <a href="/contact.html">التواصل</a>
+            <button id="theme-toggle" class="theme-btn">☀️ فاتح</button>
+        </nav>
+    </div>
+
+    <main class="container">
+        <h1 class="section-title">أدوات المطور التفاعلية</h1>
+        <p style="color:var(--muted); margin-bottom:1.5rem;">
+            أدوات خفيفة تعمل محلياً داخل متصفحك دون إرسال أي بيانات إلى خوادم خارجية.
+        </p>
+
+        <div class="grid">
+            <!-- Base64 -->
+            <section class="card tool-box">
+                <h3>ترميز / فك Base64</h3>
+                <label for="b64-input">النص:</label>
+                <textarea id="b64-input" rows="3" placeholder="اكتب نصاً هنا..."></textarea>
+                <div style="display:flex; gap:0.5rem;">
+                    <button class="btn-primary" onclick="runBase64('encode')">ترميز</button>
+                    <button class="btn-primary" onclick="runBase64('decode')">فك الترميز</button>
+                </div>
+                <label>النتيجة:</label>
+                <div id="b64-output" class="tool-output">—</div>
+            </section>
+
+            <!-- SHA-256 -->
+            <section class="card tool-box">
+                <h3>مولّد بصمة SHA-256</h3>
+                <label for="hash-input">النص الأصلي:</label>
+                <input type="text" id="hash-input" placeholder="اكتب كلمة أو نصاً...">
+                <button class="btn-primary" onclick="runSha256()">احسب SHA-256</button>
+                <label>البصمة (Hex):</label>
+                <div id="hash-output" class="tool-output">—</div>
+            </section>
+
+            <!-- JSON -->
+            <section class="card tool-box">
+                <h3>منسّق ومدقّق JSON</h3>
+                <label for="json-input">ألصق كود JSON:</label>
+                <textarea id="json-input" rows="4" placeholder='{"name":"Med Ali Tech","year":2026}'></textarea>
+                <button class="btn-primary" onclick="runJsonFormat()">تنسيق والتحقق</button>
+                <label>النتيجة:</label>
+                <pre id="json-output" class="tool-output" style="white-space:pre-wrap;">—</pre>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Med Ali Tech — <a href="https://med-ali-tech.cv">med-ali-tech.cv</a></p>
+    </footer>
+    <script src="/assets/js/main.js"></script>
+    <script src="/assets/js/tools.js"></script>
+</body>
+</html>
