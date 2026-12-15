@@ -13,21 +13,35 @@
             <a href="/projects/" class="active">المشاريع</a>
             <a href="/blog/">المدونة</a>
             <a href="/docs/architecture.html">التوثيق</a>
+            <a href="/contact.html">التواصل</a>
+            <button id="theme-toggle" class="theme-btn">☀️ فاتح</button>
         </nav>
     </div>
+
     <main class="container">
-        <h1 class="section-title">المشاريع</h1>
+        <h1 class="section-title">المشاريع التقنية</h1>
         <div class="grid">
             <article class="card">
                 <h3>Med Ali Tech Platform</h3>
-                <p>الموقع الرسمي والهوية التقنية مع نظام نشر آلي عبر GitHub Pages.</p>
+                <p>الموقع الرسمي والهوية التقنية متعددة الصفحات مع دعم الوضع الداكن/الفاتح والنشر الآلي عبر GitHub Pages.</p>
+                <p style="margin-top:0.6rem;"><a href="https://github.com/ddridi535-web/med-ali-tech" target="_blank">عرض المستودع ←</a></p>
             </article>
             <article class="card">
                 <h3>Automation Health Check</h3>
-                <p>سكربت Python نظيف لمراقبة استجابة الموقع والتحقق من حالة الخدمة.</p>
+                <p>سكربت Python نظيف للتحقق من استجابة الخدمات وحالة الموقع عبر طلبات HTTP دورية.</p>
+                <p style="margin-top:0.6rem;"><a href="/automation/site_health.py" target="_blank">عرض السكربت ←</a></p>
+            </article>
+            <article class="card">
+                <h3>Linux Lab Documentation</h3>
+                <p>توثيق تقني لبناء بيئة تطوير معزولة وإدارة خدمات الويب بأمان على Linux.</p>
+                <p style="margin-top:0.6rem;"><a href="/docs/architecture.html">قراءة التوثيق ←</a></p>
             </article>
         </div>
     </main>
-    <footer><p>&copy; 2026 Med Ali Tech</p></footer>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Med Ali Tech — <a href="https://med-ali-tech.cv">med-ali-tech.cv</a></p>
+    </footer>
+    <script src="/assets/js/main.js"></script>
 </body>
 </html>
