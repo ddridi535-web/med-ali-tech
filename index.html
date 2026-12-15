@@ -4,89 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Med Ali Tech | حلول برمجية وتقنية</title>
-    <style>
-        :root {
-            --bg: #0d1117;
-            --card: #161b22;
-            --text: #e6edf3;
-            --muted: #8b949e;
-            --accent: #2f81f7;
-            --border: #30363d;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
-        }
-        header {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 5rem 1.5rem 3rem;
-            text-align: center;
-        }
-        .badge {
-            display: inline-block;
-            padding: 0.25rem 0.8rem;
-            border: 1px solid var(--accent);
-            border-radius: 999px;
-            color: var(--accent);
-            font-size: 0.85rem;
-            margin-bottom: 1rem;
-        }
-        h1 { font-size: 2.4rem; margin-bottom: 0.8rem; }
-        header p { color: var(--muted); max-width: 600px; margin: 0 auto; }
-        main {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 0 1.5rem 4rem;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 1.2rem;
-        }
-        .card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 1.5rem;
-        }
-        .card h2 { font-size: 1.2rem; margin-bottom: 0.6rem; color: var(--accent); }
-        .card p { color: var(--muted); font-size: 0.95rem; }
-        footer {
-            text-align: center;
-            padding: 2rem 1rem;
-            border-top: 1px solid var(--border);
-            color: var(--muted);
-            font-size: 0.9rem;
-        }
-        footer a { color: var(--accent); text-decoration: none; }
-    </style>
+    <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-    <header>
-        <span class="badge">Med Ali Tech</span>
+    <div class="navbar">
+        <a href="/" class="brand">Med Ali Tech</a>
+        <nav>
+            <a href="/projects/">المشاريع</a>
+            <a href="/blog/">المدونة</a>
+            <a href="/docs/architecture.html">التوثيق</a>
+            <button id="theme-toggle" class="theme-btn">☀️ فاتح</button>
+        </nav>
+    </div>
+
+    <header class="hero">
+        <span class="badge">med-ali-tech.cv</span>
         <h1>حلول برمجية وتقنية نظيفة</h1>
         <p>تطوير مواقع الويب، أتمتة المهام بلغة Python، وإدارة بيئات Linux بسواعد احترافية.</p>
     </header>
 
-    <main>
-        <section class="card">
-            <h2>تطوير الويب</h2>
-            <p>بناء صفحات وواجهات حديثة وسريعة ومتجاوبة باستخدام HTML و CSS و JavaScript.</p>
-        </section>
-        <section class="card">
-            <h2>Python والأتمتة</h2>
-            <p>كتابة سكربتات عملية لتبسيط المهام اليومية ومعالجة البيانات وأتمتة العمليات.</p>
-        </section>
-        <section class="card">
-            <h2>أنظمة Linux</h2>
-            <p>إعداد الخوادم، إدارة الشبكات، وفهم أساسيات الحماية وتأمين الخدمات.</p>
-        </section>
+    <main class="container">
+        <div class="grid">
+            <section class="card">
+                <h2>تطوير الويب</h2>
+                <p>بناء صفحات وواجهات حديثة وسريعة ومتجاوبة باستخدام HTML و CSS و JavaScript.</p>
+            </section>
+            <section class="card">
+                <h2>Python والأتمتة</h2>
+                <p>كتابة سكربتات عملية لتبسيط المهام اليومية ومعالجة البيانات وأتمتة العمليات.</p>
+            </section>
+            <section class="card">
+                <h2>أنظمة Linux</h2>
+                <p>إعداد الخوادم، إدارة الشبكات، وفهم أساسيات الحماية وتأمين الخدمات.</p>
+            </section>
+        </div>
     </main>
 
     <footer>
-        <p>&copy; 2026 Med Ali Tech — <a href="https://med-ali-tech.cv">med-ali-tech.cv</a></p>
+        <p>&copy; <span id="year">2026</span> Med Ali Tech — <a href="https://med-ali-tech.cv">med-ali-tech.cv</a></p>
     </footer>
+    <script src="/assets/js/main.js"></script>
 </body>
 </html>
