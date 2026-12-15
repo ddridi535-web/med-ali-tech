@@ -2,7 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <title>التوثيق | Med Ali Tech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التوثيق والمعمارية | Med Ali Tech</title>
     <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
@@ -13,14 +14,37 @@
             <a href="/blog/">المدونة</a>
             <a href="/tools/">الأدوات</a>
             <a href="/docs/architecture.html" class="active">التوثيق</a>
+            <a href="/contact.html">التواصل</a>
+            <button id="theme-toggle" class="theme-btn">☀️ فاتح</button>
         </nav>
     </div>
+
     <main class="container">
-        <h1 class="section-title">معمارية المشروع</h1>
-        <div class="card">
-            <p>يعتمد المشروع على GitHub Pages للواجهة الثابتة، مع تنظيم الأصول في مجلد assets وسكربتات الأتمتة في مجلد automation.</p>
+        <h1 class="section-title">معمارية المشروع والتوثيق التقني</h1>
+
+        <div class="grid">
+            <section class="card">
+                <h3>الواجهة الأمامية (Static Site)</h3>
+                <p>ملفات HTML/CSS/JS خفيفة ومتجاوبة تعمل مباشرة عبر GitHub Pages مع دعم RTL ووضع فاتح/داكن.</p>
+            </section>
+            <section class="card">
+                <h3>شبكة DNS والنطاق</h3>
+                <p>نطاق <code>med-ali-tech.cv</code> مربوط بـ GitHub Pages عبر 4 سجلات A (185.199.108–111.153) وسجل CNAME للنطاق الفرعي <code>www</code>، مع تفعيل HTTPS.</p>
+            </section>
+            <section class="card">
+                <h3>الأتمتة والجودة (CI)</h3>
+                <p>سير عمل GitHub Actions يفحص صياغة Python والروابط المحلية تلقائياً عند كل عملية رفع إلى الفرع <code>main</code>.</p>
+            </section>
+            <section class="card">
+                <h3>الأمان ومبادئ OPSEC</h3>
+                <p>فصل هوية المشروع المهنية عن بيئات المختبر المحلية، استخدام مفاتيح SSH، تفعيل 2FA، وعدم تخزين أي أسرار داخل المستودع.</p>
+            </section>
         </div>
     </main>
-    <footer><p>&copy; 2026 Med Ali Tech</p></footer>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Med Ali Tech — <a href="https://med-ali-tech.cv">med-ali-tech.cv</a></p>
+    </footer>
+    <script src="/assets/js/main.js"></script>
 </body>
 </html>
