@@ -1,0 +1,5 @@
+Contact: mailto:contact@med-ali-tech.cv
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: ar, fr, en
+Canonical: https://med-ali-tech.cv/.well-known/security.txt
+Policy: https://med-ali-tech.cv/docs/architecture.html

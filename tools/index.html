@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>الأدوات | Med Ali Tech</title>
@@ -9,6 +11,7 @@
     <link rel="manifest" href="/manifest.json">
     <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
     <link rel="stylesheet" href="/assets/css/style.css">
+    <script defer src="/assets/js/i18n.js"></script>
 </head>
 <body>
     <div class="navbar">
@@ -34,40 +37,36 @@
         </p>
 
         <div class="grid">
-            <!-- Base64 -->
             <section class="card tool-box">
                 <h3>ترميز / فك Base64</h3>
                 <label for="b64-input">النص:</label>
                 <textarea id="b64-input" rows="3" placeholder="اكتب نصاً هنا..."></textarea>
                 <div style="display:flex; gap:0.5rem;">
-                    <button class="btn-primary" onclick="runBase64('encode')">ترميز</button>
-                    <button class="btn-primary" onclick="runBase64('decode')">فك الترميز</button>
+                    <button id="b64-encode" class="btn-primary">ترميز</button>
+                    <button id="b64-decode" class="btn-primary">فك الترميز</button>
                 </div>
                 <label>النتيجة:</label>
                 <div id="b64-output" class="tool-output">—</div>
             </section>
 
-            <!-- SHA-256 -->
             <section class="card tool-box">
                 <h3>مولّد بصمة SHA-256</h3>
                 <label for="hash-input">النص الأصلي:</label>
                 <input type="text" id="hash-input" placeholder="اكتب كلمة أو نصاً...">
-                <button class="btn-primary" onclick="runSha256()">احسب SHA-256</button>
+                <button id="hash-btn" class="btn-primary">احسب SHA-256</button>
                 <label>البصمة (Hex):</label>
                 <div id="hash-output" class="tool-output">—</div>
             </section>
 
-            <!-- JSON -->
             <section class="card tool-box">
                 <h3>منسّق ومدقّق JSON</h3>
                 <label for="json-input">ألصق كود JSON:</label>
                 <textarea id="json-input" rows="4" placeholder='{"name":"Med Ali Tech","year":2026}'></textarea>
-                <button class="btn-primary" onclick="runJsonFormat()">تنسيق والتحقق</button>
+                <button id="json-btn" class="btn-primary">تنسيق والتحقق</button>
                 <label>النتيجة:</label>
                 <pre id="json-output" class="tool-output">—</pre>
             </section>
 
-            <!-- Password Generator -->
             <section class="card tool-box">
                 <h3>مولّد كلمات المرور الآمنة</h3>
                 <label for="pw-length">الطول (8 - 64):</label>
@@ -78,19 +77,18 @@
                     <label><input type="checkbox" id="pw-digits" checked> أرقام</label>
                     <label><input type="checkbox" id="pw-symbols" checked> رموز</label>
                 </div>
-                <button class="btn-primary" onclick="generateSecurePassword()">توليد كلمة المرور</button>
+                <button id="pw-btn" class="btn-primary">توليد كلمة المرور</button>
                 <div id="pw-output" class="tool-output">—</div>
                 <small id="pw-meta" style="color:var(--muted);"></small>
             </section>
 
-            <!-- CIDR Calculator -->
             <section class="card tool-box">
                 <h3>حاسبة شبكة IPv4 / CIDR</h3>
                 <label for="cidr-ip">عنوان IPv4:</label>
                 <input type="text" id="cidr-ip" value="192.168.1.10" placeholder="192.168.1.10">
                 <label for="cidr-prefix">بادئة CIDR (0 - 32):</label>
                 <input type="text" id="cidr-prefix" value="24">
-                <button class="btn-primary" onclick="calculateCidr()">احسب الشبكة</button>
+                <button id="cidr-btn" class="btn-primary">احسب الشبكة</button>
                 <div id="cidr-output" class="tool-output">—</div>
             </section>
         </div>

@@ -1,4 +1,5 @@
-// 1. مولّد كلمات المرور الآمنة (Web Crypto)
+function t(s) { return window.i18n ? window.i18n.t(s) : s; }
+
 function generateSecurePassword() {
     const length = parseInt(document.getElementById('pw-length').value, 10) || 16;
     const useUpper = document.getElementById('pw-upper').checked;
@@ -14,7 +15,7 @@ function generateSecurePassword() {
 
     const out = document.getElementById('pw-output');
     if (!chars) {
-        out.textContent = 'اختر مجموعة أحرف واحدة على الأقل';
+        out.textContent = t('اختر مجموعة أحرف واحدة على الأقل');
         return;
     }
 
@@ -28,10 +29,9 @@ function generateSecurePassword() {
 
     const entropy = Math.round(length * Math.log2(chars.length));
     const meta = document.getElementById('pw-meta');
-    if (meta) meta.textContent = `الطول: ${length} | الإنتروبيا التقريبية: ${entropy} بت`;
+    if (meta) meta.textContent = `${t('الطول:')} ${length} | ${t('الإنتروبيا التقريبية:')} ${entropy} ${t('بت')}`;
 }
 
-// 2. حاسبة شبكة IPv4 / CIDR
 function ipToInt(ip) {
     return ip.split('.').reduce((acc, octet) => (acc << 8) + parseInt(octet, 10), 0) >>> 0;
 }
@@ -47,7 +47,7 @@ function calculateCidr() {
 
     const parts = ipInput.split('.');
     if (parts.length !== 4 || parts.some((p) => isNaN(p) || p < 0 || p > 255) || isNaN(prefix) || prefix < 0 || prefix > 32) {
-        out.textContent = 'أدخل عنوان IPv4 صحيحاً وبادئة بين 0 و 32';
+        out.textContent = t('أدخل عنوان IPv4 صحيحاً وبادئة بين 0 و 32');
         return;
     }
 
@@ -60,10 +60,20 @@ function calculateCidr() {
     const firstHost = prefix >= 31 ? network : network + 1;
     const lastHost = prefix >= 31 ? broadcast : broadcast - 1;
 
-    out.textContent =
-        `الشبكة (Network): ${intToIp(network)}/${prefix}\n` +
-        `قناع الشبكة (Mask): ${intToIp(mask)}\n` +
-        `البث (Broadcast): ${intToIp(broadcast)}\n` +
-        `نطاق المضيفين: ${intToIp(firstHost)} — ${intToIp(lastHost)}\n` +
-        `إجمالي العناوين: ${totalHosts} | مضيفون قابلون للاستخدام: ${usableHosts}`;
+    out.textContent = [
+        `${t('الشبكة (Network):')} ${intToIp(network)}/${prefix}`,
+        `${t('قناع الشبكة (Mask):')} ${intToIp(mask)}`,
+        `${t('البث (Broadcast):')} ${intToIp(broadcast)}`,
+        `${t('نطاق المضيفين:')} ${intToIp(firstHost)} — ${intToIp(lastHost)}`,
+        `${t('إجمالي العناوين:')} ${totalHosts} | ${t('مضيفون قابلون للاستخدام:')} ${usableHosts}`
+    ].join('\n');
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+    const bind = (id, fn) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('click', fn);
+    };
+    bind('pw-btn', generateSecurePassword);
+    bind('cidr-btn', calculateCidr);
+});

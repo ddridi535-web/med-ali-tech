@@ -231,3 +231,13 @@ footer {
     font-size: 0.85rem;
     font-family: monospace;
 }
+
+.lang-select {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.3rem 0.5rem;
+    cursor: pointer;
+    font-family: inherit;
+}

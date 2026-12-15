@@ -1,19 +1,14 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>التوثيق والمعمارية | Med Ali Tech</title>
     <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
     <link rel="stylesheet" href="/assets/css/style.css">
-    <link rel="manifest" href="/manifest.json">
-    <meta name="description" content="التوثيق المعماري والبنية التحتية.">
-    <link rel="canonical" href="https://med-ali-tech.cv/docs/architecture.html">
-    <meta property="og:title" content="التوثيق | Med Ali Tech">
-    <meta property="og:description" content="التوثيق المعماري والبنية التحتية.">
-    <meta property="og:url" content="https://med-ali-tech.cv/docs/architecture.html">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://med-ali-tech.cv/assets/img/hero-illustration.svg">
+    <script defer src="/assets/js/i18n.js"></script>
 </head>
 <body>
     <div class="navbar">
@@ -46,11 +41,11 @@
             </section>
             <section class="card">
                 <h3>شبكة DNS والنطاق</h3>
-                <p>نطاق <code>med-ali-tech.cv</code> مربوط بـ GitHub Pages عبر 4 سجلات A (185.199.108–111.153) وسجل CNAME للنطاق الفرعي <code>www</code>، مع تفعيل HTTPS.</p>
+                <p>نطاق med-ali-tech.cv مربوط بـ GitHub Pages عبر 4 سجلات A (185.199.108–111.153) وسجل CNAME للنطاق الفرعي www، مع تفعيل HTTPS.</p>
             </section>
             <section class="card">
                 <h3>الأتمتة والجودة (CI)</h3>
-                <p>سير عمل GitHub Actions يفحص صياغة Python والروابط المحلية تلقائياً عند كل عملية رفع إلى الفرع <code>main</code>.</p>
+                <p>سير عمل GitHub Actions يفحص صياغة Python والروابط المحلية تلقائياً عند كل عملية رفع إلى الفرع main.</p>
             </section>
             <section class="card">
                 <h3>الأمان ومبادئ OPSEC</h3>

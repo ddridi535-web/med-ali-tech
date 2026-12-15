@@ -1,4 +1,4 @@
-const CACHE_NAME = 'med-ali-tech-v1';
+const CACHE_NAME = 'med-ali-tech-v2';
 const CORE_ASSETS = [
     '/',
     '/index.html',
@@ -11,12 +11,16 @@ const CORE_ASSETS = [
     '/404.html',
     '/assets/css/style.css',
     '/assets/js/main.js',
+    '/assets/js/i18n.js',
     '/assets/js/tools.js',
     '/assets/js/advanced-tools.js',
     '/assets/img/favicon.svg',
     '/assets/img/logo-mark.svg',
     '/assets/img/hero-illustration.svg',
-    '/assets/img/architecture-diagram.svg'
+    '/assets/img/architecture-diagram.svg',
+    '/assets/img/icon-192.png',
+    '/assets/img/icon-512.png',
+    '/manifest.json'
 ];
 
 self.addEventListener('install', (event) => {
