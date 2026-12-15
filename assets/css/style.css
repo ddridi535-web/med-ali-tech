@@ -203,3 +203,31 @@ footer {
     color: var(--muted);
     font-family: monospace;
 }
+
+.tool-output {
+    white-space: pre-wrap;
+}
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.timeline-item {
+    border-right: 2px solid var(--accent);
+    padding-right: 1rem;
+}
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.8rem;
+}
+.skills-grid span {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-family: monospace;
+}
